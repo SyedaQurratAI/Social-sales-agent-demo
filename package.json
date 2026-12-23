@@ -1,0 +1,1 @@
+{"name":"social-sales-agent-demo","private":true,"scripts":{"check":"node --check api/webhook.js && node --check lib/agent.js && node --check lib/catalog.js && node --check app.js"},"type":"module","version":"1.0.0"}
