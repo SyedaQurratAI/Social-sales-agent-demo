@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Sales Agent Demo | Syeda Qurrat ul Ain</title>
+<meta name="description" content="A demo AI sales agent that answers product questions and books orders for online stores.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <p class="eyebrow">Demo by Syeda Qurrat ul Ain</p>
+    <h1>Social Sales Agent</h1>
+    <p class="sub">Product sawalon ke jawab aur order booking, ek hi chat mein.</p>
+  </div>
+  <a class="portfolio" href="https://syedaqurratai.vercel.app/" target="_blank" rel="noreferrer">Portfolio</a>
+</header>
+
+<main class="layout">
+  <section class="panel catalog" aria-label="Demo catalog">
+    <div class="panel-head">
+      <h2>Demo Store Catalog</h2>
+      <span>10 products</span>
+    </div>
+    <p class="note">Ye demo catalog hai. Asal client ke liye yehi data Shopify se live aayega.</p>
+    <div id="catalog" class="catalog-grid"></div>
+  </section>
+
+  <section class="panel chat-panel" aria-label="Agent chat demo">
+    <div class="channel-row" role="tablist" aria-label="Channel">
+      <button class="channel active" data-channel="WhatsApp">WhatsApp</button>
+      <button class="channel" data-channel="Instagram">Instagram</button>
+      <button class="channel" data-channel="Facebook">Facebook</button>
+    </div>
+    <div class="chat-head">
+      <div class="avatar">S</div>
+      <div>
+        <strong id="storeName">Demo Clothing Store</strong>
+        <p id="channelLabel">WhatsApp demo chat</p>
+      </div>
+      <span class="online">Agent online</span>
+    </div>
+    <div id="messages" class="messages" aria-live="polite"></div>
+    <div class="quick-row">
+      <button data-prompt="Pink kurti ki price kya hai?">Price poochein</button>
+      <button data-prompt="Medium size available hai?">Size poochein</button>
+      <button data-prompt="Delivery kitne din mein hogi?">Delivery</button>
+      <button data-prompt="Mujhe pink kurti order karni hai">Order karein</button>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" autocomplete="off" placeholder="Apna sawal likhein, jaise pink kurti ki price kya hai">
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <aside class="panel owner" aria-label="Owner orders">
+    <div class="panel-head">
+      <h2>Owner Orders</h2>
+      <span id="orderCount">0 orders</span>
+    </div>
+    <p class="note">Order confirm hote hi yahan nazar aayega. Asal store mein ye Shopify draft order bane ga aur owner ko WhatsApp alert jayega.</p>
+    <div id="orders" class="orders">
+      <p class="empty">Abhi koi order nahi. Chat mein order karke dekhein.</p>
+    </div>
+    <div class="rules">
+      <h3>Agent ke rules</h3>
+      <ul>
+        <li>Sirf catalog se jawab dega</li>
+        <li>Ghalat price nahi banayega</li>
+        <li>Order se pehle confirm karega</li>
+        <li>Card number kabhi nahi maangega</li>
+        <li>Mushkil sawal owner ko bhejega</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <p>Ye ek demo hai. Asal setup mein WhatsApp Business API, Instagram DM aur Shopify catalog connect hoga.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
